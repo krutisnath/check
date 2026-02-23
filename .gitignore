@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large data files that are NOT tracked with LFS
+# (remove these lines if you set up LFS properly)
+# data/raw/
+# data/processed/
+
+# Wandb / MLflow / experiment tracking
+wandb/
+mlruns/
+.mlflow/
+
+# Secrets
+.env
+secrets.yaml
